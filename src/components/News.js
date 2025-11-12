@@ -42,17 +42,18 @@ export class News extends Component {
     async componentDidMount() {
         this.updateNews()
     }
-    fetchMoreData = async () => {
-        this.setState({ page: this.state.page + 1 })
-        const url = `https://newsapi.org/v2/top-headlines?country=${this.props.country}&category=${this.props.category}&apiKey=${this.props.apiKey}&page=${this.state.page}&pageSize=${this.props.pageSize}`;
-        let data = await fetch(url);
-        let paresdData = await data.json()
-        this.setState({
-            articles: this.state.articles.concat(paresdData.articles),
-            totalResults: paresdData.totalResults,
-            loading: false
-        })
-    };
+fetchMoreData = async () => {
+    const nextPage = this.state.page + 1;
+    const url = `https://newsapi.org/v2/top-headlines?country=${this.props.country}&category=${this.props.category}&apiKey=${this.props.apiKey}&page=${nextPage}&pageSize=${this.props.pageSize}`;
+    let data = await fetch(url);
+    let parsedData = await data.json();
+    this.setState({
+        page: nextPage,
+        articles: [...(this.state.articles || []), ...(parsedData.articles || [])],
+        totalResults: parsedData.totalResults || this.state.totalResults,
+        loading: false
+    });
+};
     render() {
         return (
             <div className="container my-3">
