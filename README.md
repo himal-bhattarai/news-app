@@ -1,16 +1,16 @@
-# 📰 News App - React Edition 🚀
+# 📰 News App
 
 This project is a dynamic and responsive news application built with React.js. It fetches the latest news articles from a news API and presents them in a user-friendly interface. Users can browse news by category, country, and enjoy features like infinite scrolling and a loading progress bar. The app is designed to be easily customizable and extendable, making it a great starting point for building your own news platform.
 
-## 🚀 Key Features
+## Key Features
 
-- **Categorized News**: Browse news articles by categories such as business, entertainment, health, science, sports, and technology. 🗂️
-- **Infinite Scrolling**: Seamlessly load more news articles as you scroll down the page. ⬇️
-- **Loading Progress Bar**: A visual indicator of the loading progress when fetching news data. ⏳
-- **Responsive Design**: The app is designed to work on various screen sizes and devices. 📱💻
-- **Dynamic Updates**: Real-time updates of news articles as they are fetched from the API. 🔄
-- **API Integration**: Fetches news data from an external API, allowing for a wide range of news sources. 🌐
-- **Customizable**: Easily customize the app's appearance and functionality to fit your needs. 🎨
+- **Categorized News**: Browse news articles by categories such as business, entertainment, health, science, sports, and technology. 
+- **Infinite Scrolling**: Seamlessly load more news articles as you scroll down the page. 
+- **Loading Progress Bar**: A visual indicator of the loading progress when fetching news data. 
+- **Responsive Design**: The app is designed to work on various screen sizes and devices. 
+- **Dynamic Updates**: Real-time updates of news articles as they are fetched from the API.
+- **API Integration**: Fetches news data from an external API, allowing for a wide range of news sources.
+- **Customizable**: Easily customize the app's appearance and functionality to fit your needs. 
 
 ## 🛠️ Tech Stack
 
@@ -34,41 +34,6 @@ Follow these steps to get the project up and running on your local machine.
 
 - Node.js (version 12 or higher) installed on your machine.
 - npm or yarn package manager.
-
-### Installation
-
-1.  Clone the repository:
-
-```bash
-git clone <repository-url>
-cd news-app
-```
-
-2.  Install the dependencies:
-
-```bash
-npm install
-# or
-yarn install
-```
-
-3.  Obtain an API key from a news provider (e.g., News API) and set it as an environment variable. Create a `.env` file in the root directory and add the following line:
-
-```
-REACT_APP_NEWS_API=YOUR_API_KEY
-```
-
-### Running Locally
-
-1.  Start the development server:
-
-```bash
-npm start
-# or
-yarn start
-```
-
-2.  Open your browser and navigate to `http://localhost:3000` to view the application.
 
 ## 💻 Project Structure
 
